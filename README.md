@@ -1,1 +1,1 @@
-Screenshots for QB64-PE PR #785 test reports (macOS). Images only.
+Screenshots for QB64-PE PR test reports (macOS): #785, #837. Images only.
